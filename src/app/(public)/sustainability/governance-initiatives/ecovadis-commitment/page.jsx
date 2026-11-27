@@ -26,26 +26,53 @@ const formatHeading = (text) => {
     .join(" ")}</span>`;
 };
 
-// ── Checklist row — identical markup to Career page Checklist component
-const ChecklistItem = ({ htmlContent }) => (
-  <li className="flex items-start gap-2">
+// ── Section heading + intro copy, shared by both list sections
+const SectionIntro = ({ title, description }) => (
+  <div className={`${cstyles.sectionContent} mb-8 lg:mb-10`}>
+    {title && (
+      <div
+        dangerouslySetInnerHTML={{ __html: `<h2>${formatHeading(title)}</h2>` }}
+      />
+    )}
+    {description && (
+      <div
+        className="max-w-[70ch]"
+        dangerouslySetInnerHTML={{ __html: description }}
+      />
+    )}
+  </div>
+);
+
+// ── Checklist entry as a card, so long multi-line points stay readable
+//    instead of running the full width of the page.
+const ChecklistCard = ({ htmlContent }) => (
+  <li className="flex items-start gap-3 rounded-lg border border-[#e3e8ef] bg-white p-5 transition-colors duration-200 hover:border-[#004aa1]">
     <Image
       src="/images/tickblue.png"
-      alt="Check Icon"
+      alt=""
+      aria-hidden="true"
       width={25}
       height={25}
       className="mt-0.5 flex-shrink-0"
     />
-    <span 
-      className="text-[14px] md:text-[18px] text-[#545454] leading-relaxed [&_strong]:font-semibold"
+    <span
+      className="text-[14px] md:text-[16px] text-[#545454] leading-[28px] [&_strong]:font-semibold [&_strong]:text-[#1a1a1a]"
       dangerouslySetInnerHTML={{ __html: htmlContent }}
     />
   </li>
 );
 
+const ChecklistGrid = ({ items }) => (
+  <ul className="grid gap-4 lg:gap-5 md:grid-cols-2">
+    {items.map((item, index) => (
+      <ChecklistCard key={index} htmlContent={item} />
+    ))}
+  </ul>
+);
+
 export default async function Page() {
   const { data, error } = await getEcovadisData();
-  console.log(error)
+
   if (error || !data) {
     return <SomethingWentWrong />;
   }
@@ -74,21 +101,40 @@ export default async function Page() {
         }}
       />
 
-      {/* ── Introduction ─────────────────────────────────────────────── */}
+      {/* ── Introduction : copy beside the award badge ───────────────── */}
       {tab1 && (
         <section id="introduction" className="scroll-mt-24">
           <div className={cstyles.containerLg}>
-            <div className="flex flex-col md:flex-row items-center gap-8 lg:gap-16">
-              <div className={`${cstyles.sectionContent} w-full md:w-5/12`}>
-                <div dangerouslySetInnerHTML={{ __html: tab1.description }} />
-              </div>
-              {tab1.image && (
-                <div className="w-full md:w-7/12 flex justify-center md:justify-end">
-                  <img
-                    src={tab1.image}
-                    alt="EcoVadis Certificate"
-                    className="w-full max-w-[280px] sm:max-w-[350px] md:max-w-[450px] lg:max-w-[500px] h-auto object-contain drop-shadow-md"
+            <div className="grid items-center gap-10 lg:gap-16 md:grid-cols-12">
+              <div className={`${cstyles.sectionContent} md:col-span-7`}>
+                {tab1.title && (
+                  <div
+                    dangerouslySetInnerHTML={{
+                      __html: `<h2>${formatHeading(tab1.title)}</h2>`,
+                    }}
                   />
+                )}
+                {tab1.description && (
+                  <div
+                    className="max-w-[70ch]"
+                    dangerouslySetInnerHTML={{ __html: tab1.description }}
+                  />
+                )}
+              </div>
+
+              {tab1.image && (
+                <div className="md:col-span-5">
+                  {/* Soft tinted panel so the badge reads as a framed award
+                      rather than an image floating in whitespace. */}
+                  <div className="flex justify-center rounded-2xl bg-gradient-to-b from-[#f2f6fc] to-[#e8eff9] p-6 sm:p-10">
+                    <img
+                      src={tab1.image}
+                      alt="EcoVadis 2025 Committed Badge awarded to Electrosteel Castings"
+                      loading="lazy"
+                      decoding="async"
+                      className="h-auto w-full max-w-[260px] object-contain sm:max-w-[300px] lg:max-w-[340px]"
+                    />
+                  </div>
                 </div>
               )}
             </div>
@@ -98,27 +144,15 @@ export default async function Page() {
 
       {/* ── Section 1 : Environmental & Sustainability Initiatives ─────── */}
       {tab2 && (
-        <section id="sustainability-initiatives" className="scroll-mt-24 bg-[#f5f5f5]">
-          <div className={`${cstyles.containerLg}`}>
-            <div className={`${cstyles.sectionContent} mb-6`}>
-              {tab2.title && (
-                <div
-                  dangerouslySetInnerHTML={{
-                    __html: `<h2>${formatHeading(tab2.title)}</h2>`,
-                  }}
-                />
-              )}
-              {tab2.description && (
-                <div dangerouslySetInnerHTML={{ __html: tab2.description }} />
-              )}
-            </div>
+        <section
+          id="sustainability-initiatives"
+          className="scroll-mt-24 bg-[#f5f5f5]"
+        >
+          <div className={cstyles.containerLg}>
+            <SectionIntro title={tab2.title} description={tab2.description} />
 
-            {tab2.table_data2 && tab2.table_data2.length > 0 && (
-              <ul className="space-y-4 pb-2">
-                {tab2.table_data2.map((item, index) => (
-                  <ChecklistItem key={index} htmlContent={item} />
-                ))}
-              </ul>
+            {tab2.table_data2?.length > 0 && (
+              <ChecklistGrid items={tab2.table_data2} />
             )}
           </div>
         </section>
@@ -127,26 +161,11 @@ export default async function Page() {
       {/* ── Section 2 : Best Practices ────────────────────────────────── */}
       {tab3 && (
         <section id="best-practices" className="scroll-mt-24">
-          <div className={`${cstyles.containerLg} !pt-0`}>
-            <div className={`${cstyles.sectionContent} mb-6 pt-[clamp(32px,4vw,96px)]`}>
-              {tab3.title && (
-                <div
-                  dangerouslySetInnerHTML={{
-                    __html: `<h2>${formatHeading(tab3.title)}</h2>`,
-                  }}
-                />
-              )}
-              {tab3.description && (
-                <div dangerouslySetInnerHTML={{ __html: tab3.description }} />
-              )}
-            </div>
+          <div className={cstyles.containerLg}>
+            <SectionIntro title={tab3.title} description={tab3.description} />
 
-            {tab3.table_data2 && tab3.table_data2.length > 0 && (
-              <ul className="space-y-4">
-                {tab3.table_data2.map((item, index) => (
-                  <ChecklistItem key={index} htmlContent={item} />
-                ))}
-              </ul>
+            {tab3.table_data2?.length > 0 && (
+              <ChecklistGrid items={tab3.table_data2} />
             )}
           </div>
         </section>
