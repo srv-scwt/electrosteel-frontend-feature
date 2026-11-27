@@ -1,7 +1,7 @@
 .logo {
   position: relative;
   height: clamp(28px, 4vw, 39px);
-  width: clamp(231px, 17vw, 317px);
+  width: clamp(130px, 17vw, 300px);
   margin-bottom: 26px;
 }
 
