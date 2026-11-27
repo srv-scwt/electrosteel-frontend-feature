@@ -321,7 +321,7 @@ export default function Navbar() {
             <Link href={"/"}>
               <div className={styles.logo}>
                 <Image
-                  src="/images/logo.png"
+                  src="/images/electrosteel_logo.svg"
                   alt="Logo"
                   fill
                   className="absolute object-contain w-[100%] h-[100%] transition-all duration-300"
@@ -878,7 +878,7 @@ export default function Navbar() {
                 {/* Left Section */}
                 <div className="xl:col-span-3">
                   <Image
-                    src="/images/menubar/20240207_111708.jpg"
+                    src="/images/menubar/about-menu-image2.webp"
                     alt="menuimg"
                     width={336}
                     height={273}
@@ -1272,7 +1272,7 @@ export default function Navbar() {
                 {/* Left Section */}
                 <div className="xl:col-span-3">
                   <Image
-                    src="/images/menubar/20240207_111708.jpg"
+                    src="/images/menubar/product-menu-image.webp"
                     alt="menuimg"
                     width={336}
                     height={273}
@@ -1820,7 +1820,7 @@ export default function Navbar() {
                 {/* Left Section */}
                 <div className="xl:col-span-3">
                   <Image
-                    src="/images/menubar/20240207_111708.jpg"
+                    src="/images/menubar/sus-menu-image.webp"
                     alt="menuimg"
                     width={336}
                     height={273}
@@ -2107,7 +2107,7 @@ export default function Navbar() {
                 {/* Left Section */}
                 <div className="xl:col-span-3">
                   <Image
-                    src="/images/menubar/20240207_111708.jpg"
+                    src="/images/menubar/invester-menu-image.webp"
                     alt="menuimg"
                     width={336}
                     height={273}
