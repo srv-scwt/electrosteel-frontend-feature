@@ -43,16 +43,44 @@ const nextConfig = {
       process.env.NODE_ENV === "production" ? { exclude: ["error"] } : false,
   },
   images: {
-    unoptimized: true,
+    // Image optimization is ON: <Image> is served via /_next/image, resized
+    // per device and converted to WebP/AVIF. Requirements:
+    // - Every external image host must be listed below, or that image 400s.
+    // - The CDN (CloudFront) must include the query string in the cache key
+    //   for /_next/image, otherwise different images collide in the cache.
+    // Set `unoptimized: true` to switch back to serving original files.
+    formats: ["image/avif", "image/webp"],
+    // Optimized copies are cached for at least 1 day (CMS uploads get a new
+    // timestamped filename, so a replaced image never reuses a stale copy).
+    minimumCacheTTL: 86400,
     remotePatterns: [
+      // CMS uploads (absolute URLs stored by the admin)
       {
         protocol: "https",
-        hostname: "**.fbcdn.net",
+        hostname: "www.electrosteel.com",
+        pathname: "/electrosteel-static-assets/**",
       },
       {
         protocol: "https",
         hostname: "electrosteel.com",
-        pathname: "/uploads/**",
+        pathname: "/**",
+      },
+      // Relative CMS paths are resolved against NEXT_PUBLIC_IMAGE_URL
+      {
+        protocol: "https",
+        hostname: "api.electrosteel.com",
+        pathname: "/**",
+      },
+      // Newsroom / gallery media
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+        pathname: "/**",
+      },
+      // Social feed (Facebook / Instagram CDN)
+      {
+        protocol: "https",
+        hostname: "**.fbcdn.net",
       },
     ],
   },

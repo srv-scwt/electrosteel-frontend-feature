@@ -108,7 +108,7 @@ export default function HeroSection({ slides, miniStats }) {
                   src={createImageSourceURL(slide?.src)}
                   alt={stripHtmlTags(slide?.src)}
                   fill
-                  priority={index === 0}
+                  preload={index === 0}
                   className="absolute inset-0 object-fill object-center z-0"
                 />
               )}
