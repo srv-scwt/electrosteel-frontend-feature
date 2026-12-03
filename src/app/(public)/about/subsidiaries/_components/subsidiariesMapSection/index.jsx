@@ -319,7 +319,6 @@ const SubsidiariesMapSection = () => {
                             src="/images/maps/map_img2.webp"
                             alt="World map"
                             fill
-                            priority
                             sizes="100vw"
                         />
                         </div>

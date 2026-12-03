@@ -35,7 +35,9 @@ export default function HeroSection({data , objectPosition="object-center"}) {
         src={imageSource}
         alt={data?.title || "Hero Section"}
         fill
-        priority
+        // LCP image on every inner page: load eagerly at high priority.
+        loading="eager"
+        fetchPriority="high"
         className={`${data?.imageFit ?? "object-cover"} ${objectPosition} `}
       />
 

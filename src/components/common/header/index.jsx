@@ -500,6 +500,7 @@ export default function Navbar() {
               <input
                 id="search-input"
                 type="text"
+                aria-label="Search the website"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full py-2 px-4 text-gray-800 focus:outline-none text-lg"
@@ -507,6 +508,7 @@ export default function Navbar() {
               />
               <button
                 type="submit"
+                aria-label="Search"
                 className={`ml-4 !cursor-pointer text-gray-600 hover:text-gray-800 focus:outline-none`}
               >
                 <GoSearch size={24} color="#1E2934" />

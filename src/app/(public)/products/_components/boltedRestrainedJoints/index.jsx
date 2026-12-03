@@ -19,7 +19,6 @@ const BoltedRestrainedJoints = ({ data, className = "", label , title , roundedC
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw,(max-width: 1200px) 100vw,100vw"
-              priority
             />
           </div>
          <div className={`${style.tableWrapper} ${className}`}>

@@ -106,9 +106,18 @@ export default function HeroSection({ slides, miniStats }) {
               ) : (
                 <Image
                   src={createImageSourceURL(slide?.src)}
-                  alt={stripHtmlTags(slide?.src)}
+                  alt={
+                    [slide?.title, slide?.highlight]
+                      .filter(Boolean)
+                      .map((text) => stripHtmlTags(text))
+                      .join(" ") || "Electrosteel"
+                  }
                   fill
-                  preload={index === 0}
+                  // First slide is the LCP image: fetch it eagerly at high
+                  // priority (Next 16's `priority`/`preload` don't set
+                  // fetchpriority on the <img>).
+                  loading={index === 0 ? "eager" : undefined}
+                  fetchPriority={index === 0 ? "high" : undefined}
                   className="absolute inset-0 object-fill object-center z-0"
                 />
               )}

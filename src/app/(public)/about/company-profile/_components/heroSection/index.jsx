@@ -11,7 +11,8 @@ export default function HeroSection() {
         src={"/images/hero_banner.webp"}
         alt={"Hero Section"}
         fill
-        priority
+        loading="eager"
+        fetchPriority="high"
         className="object-cover"
       />
 

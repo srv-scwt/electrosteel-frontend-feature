@@ -225,7 +225,7 @@ const Footer = async () => {
                       <div className="flex gap-2 h-[80px]">
                         {businessAreas.map((img, i) => (
                           <div key={i} className="relative w-full h-full">
-                            <Link target="_blank" href="/images/162355236_Electrosteel_Group_Wins_ET_Iconic_Awards_171023.pdf">
+                            <Link target="_blank" href="/images/162355236_Electrosteel_Group_Wins_ET_Iconic_Awards_171023.pdf" aria-label="Electrosteel Group wins ET Iconic Awards (PDF, opens in a new tab)">
                               <Image src={img.image} alt="" fill className="object-contain object-left-bottom" />
                             </Link>
                           </div>

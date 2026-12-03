@@ -31,7 +31,6 @@ const DipProductDetails = ({ tableData, data, tableExtraData }) => {
               sizes="(max-width: 768px) 100vw,
                (max-width: 1200px) 100vw,
                100vw"
-              priority
             />
           </div>
           <div className="py-4">

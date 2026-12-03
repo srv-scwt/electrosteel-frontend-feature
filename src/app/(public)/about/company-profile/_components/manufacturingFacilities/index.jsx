@@ -135,7 +135,6 @@ export default function ManufacturingFacilities({ data, facilities = [] }) {
                             src="/images/truckGIF3.gif"
                             alt="truck"
                             fill
-                            priority
                             className="object-fit rotate-y-[-180deg] w-[60%] h-[60%]"
                           />
                         </div>

@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import useNearViewport from "@/hooks/useNearViewport";
 
 /**
  * Drop-in <video> for below-the-fold background videos. The source is only
@@ -8,24 +8,7 @@ import { useEffect, useRef, useState } from "react";
  * that are visible on first paint (hero banners).
  */
 export default function LazyVideo({ src, rootMargin = "300px 0px", ...props }) {
-  const videoRef = useRef(null);
-  const [isNearViewport, setIsNearViewport] = useState(false);
-
-  useEffect(() => {
-    const node = videoRef.current;
-    if (!node) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsNearViewport(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin }
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, [rootMargin]);
+  const [videoRef, isNearViewport] = useNearViewport(rootMargin);
 
   return (
     <video

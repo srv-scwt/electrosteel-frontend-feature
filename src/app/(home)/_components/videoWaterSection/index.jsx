@@ -2,12 +2,14 @@
 import Image from "next/image";
 import React from "react";
 import LazyVideo from "@/components/common/LazyVideo";
+import useNearViewport from "@/hooks/useNearViewport";
 import styles from "./style.module.css";
 import { ButtonLink } from "@/components/ui/Button";
 import { createVideoSourceURL } from "@/utils";
 
 export default function VideoWaterSection({ waterSectionData }) {
   const dropWaterSectionData = waterSectionData?.[0];
+  const [dropRef, isDropNear] = useNearViewport();
 
   return (
     <section className="relative w-full overflow-hidden">
@@ -38,13 +40,22 @@ export default function VideoWaterSection({ waterSectionData }) {
 
             {/* Right Content */}
             <div className={`flex items-start justify-end ${styles.videoDropBanner}`}>
-              <div className={`relative top-0 flex justify-start items-start ${styles.dropGifImage}`}>
-                <Image
-                  src={"/images/gif/waterdrop.webp"}
-                  fill
-                  alt="drop"
-                  className="absolute w-[100%] h-[100%] object-cover object-right"
-                />
+              <div
+                ref={dropRef}
+                className={`relative top-0 flex justify-start items-start ${styles.dropGifImage}`}
+              >
+                {/* ~1 MB animated WebP: only mount it once the section is
+                    near the viewport. Next can't resize animated images,
+                    so skip the optimizer and serve the file directly. */}
+                {isDropNear && (
+                  <Image
+                    src={"/images/gif/waterdrop.webp"}
+                    fill
+                    unoptimized
+                    alt="drop"
+                    className="absolute w-[100%] h-[100%] object-cover object-right"
+                  />
+                )}
               </div>
               <div className={`hidden lg:block relatives ${styles.twoLeaves}`}>
                 <Image
