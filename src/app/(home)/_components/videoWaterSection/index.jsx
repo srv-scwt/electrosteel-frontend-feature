@@ -1,23 +1,47 @@
 "use client";
 import Image from "next/image";
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import styles from "./style.module.css";
 import { ButtonLink } from "@/components/ui/Button";
 import { createVideoSourceURL } from "@/utils";
 
 export default function VideoWaterSection({ waterSectionData }) {
   const dropWaterSectionData = waterSectionData?.[0];
+  const sectionRef = useRef(null);
+  // This section sits below the fold; attach the video source only once the
+  // section approaches the viewport so the MP4 doesn't compete with the hero.
+  const [isNearViewport, setIsNearViewport] = useState(false);
 
-  
+  useEffect(() => {
+    const node = sectionRef.current;
+    if (!node) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsNearViewport(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "300px 0px" }
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="relative w-full overflow-hidden">
+    <section ref={sectionRef} className="relative w-full overflow-hidden">
       {/* Background Video */}
       <video
-        src={createVideoSourceURL(dropWaterSectionData?.video)}
+        src={
+          isNearViewport
+            ? createVideoSourceURL(dropWaterSectionData?.video)
+            : undefined
+        }
         autoPlay
         muted
         loop
         playsInline
+        preload="none"
         className="absolute inset-0 w-full h-full object-cover"
       />
       <div className="absolute inset-0 bg-[#004AA175]" />
@@ -40,7 +64,7 @@ export default function VideoWaterSection({ waterSectionData }) {
             <div className={`flex items-start justify-end ${styles.videoDropBanner}`}>
               <div className={`relative top-0 flex justify-start items-start ${styles.dropGifImage}`}>
                 <Image
-                  src={"/images/gif/waterdrop.gif"}
+                  src={"/images/gif/waterdrop.webp"}
                   fill
                   alt="drop"
                   className="absolute w-[100%] h-[100%] object-cover object-right"

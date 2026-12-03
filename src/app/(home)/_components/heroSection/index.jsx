@@ -28,6 +28,22 @@ export default function HeroSection({ slides, miniStats }) {
     ];
   }, [slides]);
 
+  // Slides are stacked and cross-faded, so every slide is in the viewport and
+  // lazy-loading never kicks in. Only mount a slide's background media once it
+  // is current or next up (and keep it mounted after), so first load fetches
+  // one or two backgrounds instead of all of them.
+  const slideCount = Array.isArray(orderedSlides) ? orderedSlides.length : 0;
+  const [loadedSlides, setLoadedSlides] = useState(() => new Set([0, 1]));
+  const [loadedFor, setLoadedFor] = useState(current);
+
+  // Adjust state during render when the slide changes (React's recommended
+  // alternative to syncing state in an effect).
+  if (loadedFor !== current && slideCount) {
+    const next = (current + 1) % slideCount;
+    setLoadedFor(current);
+    setLoadedSlides((prev) => new Set([...prev, current, next]));
+  }
+
   const prevSlide = () => {
     setCurrent((prev) => (prev === 0 ? orderedSlides?.length - 1 : prev - 1));
   };
@@ -67,16 +83,10 @@ export default function HeroSection({ slides, miniStats }) {
                 }`}
             >
               {/* Background: Image or Video */}
-              {slide?.type === "video" ? (
-                // <video
-                //   ref={videoRef}
-                //   src={createVideoSourceURL(slide?.src)}
-                //   autoPlay
-                //   muted={isMuted}
-                //   loop
-                //   playsInline
-                //   className="absolute inset-0 w-full h-full object-contain object-bottom z-0"
-                // />
+              {!loadedSlides.has(index) ? null : slide?.type === "video" ? (
+                // Videos only mount while visible so a hidden slide doesn't keep
+                // downloading/decoding in the background.
+                index === current && (
                 <video
                   ref={videoRef}
                   autoPlay
@@ -92,11 +102,13 @@ export default function HeroSection({ slides, miniStats }) {
                   />
                   Your browser does not support the video tag.
                 </video>
+                )
               ) : (
                 <Image
                   src={createImageSourceURL(slide?.src)}
                   alt={stripHtmlTags(slide?.src)}
                   fill
+                  priority={index === 0}
                   className="absolute inset-0 object-fill object-center z-0"
                 />
               )}

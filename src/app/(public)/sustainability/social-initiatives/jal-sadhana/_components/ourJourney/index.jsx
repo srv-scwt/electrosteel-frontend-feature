@@ -103,7 +103,7 @@ const OurJourney = ({ label, data = [] }) => {
       <div className={styles.mileStoneBannerWrapper}>
         <div className={styles.mileStoneBanner}>
           <Image
-            src="/images/pipeBanner.png"
+            src="/images/pipeBanner.webp"
             alt="pipeBanner"
             fill
             className="absolute object-cover object-center"
