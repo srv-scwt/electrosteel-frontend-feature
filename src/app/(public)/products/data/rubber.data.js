@@ -6,7 +6,7 @@ export const rubberData = {
      
        <p>ELECTROSTEEL CASTINGS LIMITED has established a Rubber Products Manufacturing Plant at Punganur, Andhra Pradesh. The Rubber Products Unit has been engaged in the manufacturing of specialized and intricate Push-on type Rubber Gaskets, used for joint sealing of Ductile iron pipeline systems. We are also manufacturing moulded Rubber Products for Railways, and other Industrial Rubber products for critical applications, all meeting the highest quality standards and focusing on import substitution.</p>
     `,
-    image: "/images/product-details/update-overview.png",
+    image: "/images/product-details/update-overview.webp",
   },
   section2: {
     title: "<h2>Why Choose Electrosteel <span>Rubber Products ?</span> </h2>",
@@ -46,7 +46,7 @@ export const rubberData = {
         <li>Flange Gaskets - Size Range: 80 mm to 1000 mm</li>
       </ul>
     `,
-    image: "/images/product-details/range-img.png",
+    image: "/images/product-details/range-img.webp",
   },
 
   section5: {

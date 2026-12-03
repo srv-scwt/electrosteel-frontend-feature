@@ -21,7 +21,7 @@ const OurGuidingPrinciplesSection = () => {
                     {/* right Image */}
                     <div className="relative w-full h-64 md:h-70 xl:h-[350px] overflow-hidden shadow-md">
                         <Image
-                            src="/images/corporateProfileImg.jpg"
+                            src="/images/corporateProfileImg.webp"
                             alt="Factory"
                             fill
                             className="object-cover"

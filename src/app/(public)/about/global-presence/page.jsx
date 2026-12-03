@@ -25,7 +25,7 @@ export async function generateMetadata() {
 
 const heroData = {
   title: "Global Presence",
-  banner: "/images/board/steptodown.png"
+  banner: "/images/board/steptodown.webp"
 }
 
 const page = async ({ searchParams }) => {

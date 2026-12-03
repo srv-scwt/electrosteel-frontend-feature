@@ -4,7 +4,7 @@ export async function getEpdPublications() {
   try {
     const response = await ServerFetch(
       `/frontend/sustainability/epd-publications-data`,
-      { mode: "SSR", revalidate: 0 }
+      { mode: "SSR" }
     );
 
     if (!response) {

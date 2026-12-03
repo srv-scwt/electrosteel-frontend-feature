@@ -12,7 +12,7 @@ const videoList = [
         title: "ECL Corporate AV | Small Version",
         description:
             "Electrosteel, a premier supplier of water infrastructure and pipeline solutions with nearly 70 years of experience and a presence in over 114 countries, is thrilled to unveil our latest Corporate Video!",
-        thumbnail: "/images/digital/video-thumbs1.png",
+        thumbnail: "/images/digital/video-thumbs1.webp",
         // videoUrl: "https://www.youtube.com/watch?v=rIMA-dYEHrs&t=1s",
     },
     {
@@ -20,7 +20,7 @@ const videoList = [
         title: "Electrosteel CSR Impact Video",
         description:
             "Our CSR initiatives are driving real change in communities through education, healthcare, and sustainability.",
-        thumbnail: "/images/digital/video-thumbs2.png",
+        thumbnail: "/images/digital/video-thumbs2.webp",
         // videoUrl: "https://www.youtube.com/watch?v=rIMA-dYEHrs&t=1s",
     },
 
@@ -59,7 +59,7 @@ const videoList = [
         title: "Electrosteel Jal Sevak Samman 2.0 Celebrating Water Warriors | Throwback",
         description:
             "Throwback to Electrosteel Castings Ltd Jal Sevak Samman Awards 2.0! Join us as we relive the moments, the magic, the achievements. Here's to the innovation, the passion and the efforts that went in.",
-        thumbnail: "/images/digital/video-thumbs5.png",
+        thumbnail: "/images/digital/video-thumbs5.webp",
         // videoUrl: "https://www.youtube.com/watch?v=rIMA-dYEHrs&t=1s",
     },
     {
@@ -67,7 +67,7 @@ const videoList = [
         title: "Electrosteel's Electropur DI Pipes|Revolutionizing South African Water",
         description:
             "Electrosteel Castings Ltd is proud to introduce the Paarl Pipeline Project from the historic town of Paarl, South Africa. This groundbreaking initiative marks the beginning of a transformative phase in the region's water infrastructure, starting with the crucial upgrade and replacement of the bulk water pipeline between Ysterbrug and Victoria Pump Station. At the heart of this project is Electrosteel's revolutionary Electropur technology. Engineered for superior durability, Electropur offers long-lasting performance with high resistance to abrasion, chemicals, and fluid friction loss, making it ideal for water and wastewater management in diverse pH conditions. As we introduce this cutting-edge technology to Paarl, we lay the foundation for a sustainable and efficient water future in the region. Stay tuned as we continue to innovate and deliver excellence in every phase of the Paarl Pipeline Project.",
-        thumbnail: "/images/digital/video-thumbs6.png",
+        thumbnail: "/images/digital/video-thumbs6.webp",
         // videoUrl: "https://www.youtube.com/watch?v=rIMA-dYEHrs&t=1s",
     },
     {

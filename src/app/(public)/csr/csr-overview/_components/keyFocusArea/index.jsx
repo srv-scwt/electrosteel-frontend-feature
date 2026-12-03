@@ -6,7 +6,7 @@ import { OutlineButtonLink } from '@/components/ui/Button';
 
 const KeyFocusAreaSection = () => {
   return (
-    <section className="bg-[url('/images/csr/csr-section-bg.png')] bg-cover bg-no-repeat bg-center">
+    <section className="bg-[url('/images/csr/csr-section-bg.webp')] bg-cover bg-no-repeat bg-center">
       <div className={styles.containerLg}>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 md:gap-8 lg:gap-12 items-center">
           {/* Left Image */}

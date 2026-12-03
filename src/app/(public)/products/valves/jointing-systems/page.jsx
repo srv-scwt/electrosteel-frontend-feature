@@ -36,7 +36,7 @@ const FlexiblePush = {
   </li>
 </ul>
   `,
-    image: "/images/growing_section.png",
+    image: "/images/growing_section.webp",
 };
 
 const data2 = {
@@ -46,7 +46,7 @@ const data2 = {
     desc: `
     <P>Where it is necessary to deflect the pipeline from a straight line, either in the vertical or horizontal plane, deflection at the joint should not exceed the following:</P>
   `,
-    image: "/images/growing_section.png",
+    image: "/images/growing_section.webp",
 
     tableData: {
         columns: ["Push on Joint", "Maximum Deflection Angle"],
@@ -79,7 +79,7 @@ const FlangedJoints = {
   </li>
 </ul>
   `,
-    image: "/images/growing_section.png",
+    image: "/images/growing_section.webp",
 };
 
 const data4 = {
@@ -100,7 +100,7 @@ const data4 = {
   </li>
 </ul>
   `,
-    image: "/images/growing_section.png",
+    image: "/images/growing_section.webp",
 };
 
 const BoltedRestrained = {
@@ -130,7 +130,7 @@ const BoltedRestrained = {
   </li>
 </ul>
   `,
-    image: "/images/growing_section.png",
+    image: "/images/growing_section.webp",
 };
 
 const data6 = {
@@ -163,7 +163,7 @@ const data6 = {
   </li>
 </ul>
   `,
-    image: "/images/growing_section.png",
+    image: "/images/growing_section.webp",
 };
 
 const page = () => {

@@ -29,7 +29,7 @@ export default async function Page() {
       const heroData = {
         banner:
           createImageSourceURL(homeBanner?.data?.image) ??
-          "/images/blog/blogBanner.jpg",
+          "/images/blog/blogBanner.webp",
         title: homeBanner?.data?.title ?? "FAQ",
       };
     return (

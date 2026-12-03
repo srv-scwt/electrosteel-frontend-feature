@@ -21,7 +21,7 @@ export default function ManufacturingFacilities({ data, facilities = [] }) {
 
       <div className="absolute inset-0 -z-10">
         <Image
-          src="/images/map-bg.png"
+          src="/images/map-bg.webp"
           alt="Map Background"
           fill
           className="object-cover"

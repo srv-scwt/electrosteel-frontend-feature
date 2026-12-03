@@ -15,7 +15,7 @@ import GuidingPrinciples from './_components/guidingPrinciplesSection'
 const page = () => {
   return (
     <>
-    <HeroSection data={{ title: "Vision and Mission", banner: "/images/hero_banner.png" }} />
+    <HeroSection data={{ title: "Vision and Mission", banner: "/images/hero_banner.webp" }} />
     <VisionSection />
     <GuidingPrinciples />
     </>

@@ -1,7 +1,7 @@
 export const people = [
   {
     id: 1,
-    image: "/images/board/md/b1.png",
+    image: "/images/board/md/b1.webp",
     name: "Mr. Umang Kejriwal",
     role: "Managing Director",
     description:
@@ -9,7 +9,7 @@ export const people = [
   },
   {
     id: 2,
-    image: "/images/board/md/b2.png",
+    image: "/images/board/md/b2.webp",
     name: "Mr. Mayank Kejriwal",
     role: "Joint Managing Director",
     description:
@@ -17,7 +17,7 @@ export const people = [
   },
   {
     id: 3,
-    image: "/images/board/md/b3.jpg",
+    image: "/images/board/md/b3.webp",
     name: "Mr. Amrendra Prasad Verma",
     role: "Independent Director",
     description:
@@ -25,7 +25,7 @@ export const people = [
   },
   {
     id: 4,
-    image: "/images/board/md/b4.png",
+    image: "/images/board/md/b4.webp",
     name: "Dr. Mohua Banerjee",
     role: "Independent Director",
     description:
@@ -41,7 +41,7 @@ export const people = [
   },
   {
     id: 6,
-    image: "/images/board/md/b6.png",
+    image: "/images/board/md/b6.webp",
     name: "Mr. Jinendra Kumar Jain",
     role: "Independent Director",
     description:
@@ -73,7 +73,7 @@ export const people = [
   },
   {
     id: 10,
-    image: "/images/board/md/b10.png",
+    image: "/images/board/md/b10.webp",
     name: "Mrs. Sangeeta Singh",
     role: "Independent Director",
     description:
@@ -81,7 +81,7 @@ export const people = [
   },
   {
     id: 11,
-    image: "/images/board/md/b11.png",
+    image: "/images/board/md/b11.webp",
     name: "Mr. Bikramjit Ghosh",
     role: "Independent Director",
     description:
@@ -89,7 +89,7 @@ export const people = [
   },
   {
     id: 12,
-    image: "/images/board/md/b12.png",
+    image: "/images/board/md/b12.webp",
     name: "Mr. Sunil Katial",
     role: "Director-In-Charge",
     description:
@@ -97,7 +97,7 @@ export const people = [
   },
   {
     id: 13,
-    image: "/images/board/md/b13.png",
+    image: "/images/board/md/b13.webp",
     name: "Mr. Uddhav Kejriwal",
     role: "Whole-time Director",
     description:
@@ -105,7 +105,7 @@ export const people = [
   },
   {
     id: 14,
-    image: "/images/board/md/b14.png",
+    image: "/images/board/md/b14.webp",
     name: "Mrs. Priyamanjari Todi",
     role: "Whole-time Director",
     description:
@@ -113,7 +113,7 @@ export const people = [
   },
   {
     id: 15,
-    image: "/images/board/md/b15.png",
+    image: "/images/board/md/b15.webp",
     name: "Mrs. Radha Kejriwal Agarwal",
     role: "Whole-time Director",
     description:
@@ -121,7 +121,7 @@ export const people = [
   },
   {
     id: 16,
-    image: "/images/board/md/b16.png",
+    image: "/images/board/md/b16.webp",
     name: "Mrs. Nityangi Kejriwal Jaiswal",
     role: "Whole-time Director",
     description:

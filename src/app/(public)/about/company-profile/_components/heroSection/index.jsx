@@ -8,7 +8,7 @@ export default function HeroSection() {
     <section className="relative w-full h-[250px] sm:h-[320px] md:h-[420px] lg:h-[480px]">
       {/* Background Image */}
       <Image
-        src={"/images/hero_banner.png"}
+        src={"/images/hero_banner.webp"}
         alt={"Hero Section"}
         fill
         priority

@@ -19,7 +19,7 @@ export default function VisionSection() {
           {/* Right Image */}
           <div className="relative w-full h-64 md:h-80 lg:h-[300px]  overflow-hidden shadow-md">
             <Image
-              src="/images/corporateProfileImg.jpg"
+              src="/images/corporateProfileImg.webp"
               alt="Factory"
               fill
               className="object-cover"

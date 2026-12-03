@@ -15,7 +15,7 @@ export async function generateMetadata() {
 }
 const page = async () => {
   const heroData = {
-    banner: "/images/events/eventsBanner.jpg",
+    banner: "/images/events/eventsBanner.webp",
     title: "Events",
     imageFit: "object-cover",
     opacity: 'opacity-30'

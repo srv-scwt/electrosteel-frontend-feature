@@ -11,10 +11,10 @@ import "swiper/css/navigation";
 const TwentyFiveYearsGloriousSection = () => {
   // Image data — add as many as you like
   const sliderImages = [
-    "/images/corporateProfileImg.jpg",
-    "/images/electrosteel-slider/slider1.png",
-    "/images/electrosteel-slider/slider2.jpg",
-    "/images/electrosteel-slider/slider3.jpg",
+    "/images/corporateProfileImg.webp",
+    "/images/electrosteel-slider/slider1.webp",
+    "/images/electrosteel-slider/slider2.webp",
+    "/images/electrosteel-slider/slider3.webp",
   ];
 
   return (

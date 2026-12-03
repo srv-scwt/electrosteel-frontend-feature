@@ -2,7 +2,7 @@ export const paintsData = {
   hero: {
     title: "PAINT",
     subtitle: "<div class='text-sm font-bold text-[#004aa1] mb-2 tracking-widest uppercase'>MADE TO RESIST. DESIGNED TO LAST.</div>",
-    banner: "/images/paints/banner.jpeg",
+    banner: "/images/paints/banner.webp",
   },
   ElectrosteelLegacyofInnovation: {
     title: "<h2>Electrosteel: A Legacy of <span>Innovation</span></h2>",
@@ -11,8 +11,8 @@ export const paintsData = {
   PaintOverview: {
     title: "Industrial Paints <span>Overview</span>",
     description: "<p>Electrosteel has over 14 years of paint manufacturing experience and deep expertise in industrial coatings that combine durability with vibrant aesthetics.</p><p>Our paint facility is located in Bansberia, Hooghly, West Bengal, and operates on a 2-acre site with 30% green coverage.</p><p>Manufactured under stringent quality standards and developed with advanced formulation technology, Electrosteel Paints combine durability, aesthetic finish, and sustainable performance for modern industrial applications.</p>",
-    image: "/images/product-details/update-overview.png",
-    image: "/images/paints/New Project (13).jpg.jpeg",
+    image: "/images/product-details/update-overview.webp",
+    image: "/images/paints/New Project (13).jpg.webp",
   },
   
   PaintTechnologyMantra: {
@@ -20,8 +20,8 @@ export const paintsData = {
     description: "<p>From robotic core making operations to world-class coated pipes produced with our proprietary paints, technology drives every aspect of our manufacturing process. Our paint plant represents the culmination of decades of industrial expertise.</p>",
     slider_images: [
       { img: "/images/products/ru.jpg", title: "Tech 1" },
-      { img: "/images/product-details/range-img.png", title: "Tech 2" },
-      { img: "/images/blog/blogBanner.jpg", title: "Tech 3" },
+      { img: "/images/product-details/range-img.webp", title: "Tech 2" },
+      { img: "/images/blog/blogBanner.webp", title: "Tech 3" },
       { img: "/images/products/ru.jpg", title: "Tech 4" }
     ]
   },
@@ -75,12 +75,12 @@ export const paintsData = {
     title: "<h2>Product <span>Categories</span></h2>",
     description: "<p>Comprehensive coating solutions engineered to deliver corrosion protection, durability, performance, and infrastructure excellence across diverse industrial applications.</p>",
     card: [
-      { title: "Primers", desc: "Provides superior adhesion, corrosion resistance, effective surface preparation, and long-term substrate protection. Major application areas are: Steel structures, pipelines, valves, fittings, fabrication units, foundries, and industrial equipment.", image: "/images/paint/product_categories/PRIMER 1.png" },
-      { title: "Mid-Coats", desc: "Provides enhanced film build, improved barrier protection, superior inter-coat adhesion, and extended coating system life. Major application areas are: Water pipelines, sewage systems, storage tanks, process equipment, and industrial infrastructure.", image: "/images/paint/product_categories/MID COATS 1.png" },
+      { title: "Primers", desc: "Provides superior adhesion, corrosion resistance, effective surface preparation, and long-term substrate protection. Major application areas are: Steel structures, pipelines, valves, fittings, fabrication units, foundries, and industrial equipment.", image: "/images/paint/product_categories/PRIMER 1.webp" },
+      { title: "Mid-Coats", desc: "Provides enhanced film build, improved barrier protection, superior inter-coat adhesion, and extended coating system life. Major application areas are: Water pipelines, sewage systems, storage tanks, process equipment, and industrial infrastructure.", image: "/images/paint/product_categories/MID COATS 1.webp" },
       { title: "Top-Coats", desc: "Provides excellent finish, colour retention, gloss, weather resistance, abrasion resistance, and long-term durability. Major application areas are: Industrial structures, pipelines, machinery, equipment, water infrastructure, and external metal surfaces.", image: "/images/paint/product_categories/TOP COATS (2) 1.png" },
       { title: "Thinners", desc: "Provides optimised viscosity control, improved application properties, efficient equipment cleaning, and enhanced coating performance. Major application areas are: Epoxy coatings, PU coatings, general industrial painting, and maintenance applications.", image: "/images/paint/product_categories/EPOXY THINNER 1.png" },
-      { title: "Speciality Coatings", desc: "Specialised protection for high-temperature environments, road safety applications, anti-rust treatment, marking systems, and industrial maintenance requirements.", image: "/images/paint/product_categories/SPECIALTY COATINGS (2) 1.png" },
-      { title: "Custom Solutions", desc: "We also develop paints based on customer requirements and specific industrial applications.", image: "/images/paint/product_categories/COLOR BUCKETS 1.png" }
+      { title: "Speciality Coatings", desc: "Specialised protection for high-temperature environments, road safety applications, anti-rust treatment, marking systems, and industrial maintenance requirements.", image: "/images/paint/product_categories/SPECIALTY COATINGS (2) 1.webp" },
+      { title: "Custom Solutions", desc: "We also develop paints based on customer requirements and specific industrial applications.", image: "/images/paint/product_categories/COLOR BUCKETS 1.webp" }
     ]
   },
   ComprehensiveProductRange: {

@@ -21,7 +21,7 @@ const PushOnJointsSection = () => {
           {/* Right Image */}
           <div className="relative w-full h-64 md:h-80 lg:h-100 overflow-hidden shadow-md">
             <Image
-              src="/images/investors/img1.png"
+              src="/images/investors/img1.webp"
               alt="img"
               fill
               className="object-cover object-top"

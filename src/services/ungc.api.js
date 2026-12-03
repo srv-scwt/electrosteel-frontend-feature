@@ -4,7 +4,7 @@ export async function getUngcData() {
   try {
     const response = await ServerFetch(
       `/frontend/sustainability/ungc-data`,
-      { mode: "SSR", revalidate: 0 }
+      { mode: "SSR" }
     );
 
     if (!response) {

@@ -19,7 +19,7 @@ const BusinessOverview = ({ data, badges = [] }) => {
     <section 
       id={"TestPerformed"} 
       className={`${styles.backgroundImg}`}
-      style={{ backgroundImage: `url('${data?.image ? createImageSourceURL(data.image) : '/images/product-details/PaintBanner-2.png'}')` }}
+      style={{ backgroundImage: `url('${data?.image ? createImageSourceURL(data.image) : '/images/product-details/PaintBanner-2.webp'}')` }}
     >
       <div className={styles.container}>
         <div className={`${cstyle.sectionContent} ${styles.title}`}>

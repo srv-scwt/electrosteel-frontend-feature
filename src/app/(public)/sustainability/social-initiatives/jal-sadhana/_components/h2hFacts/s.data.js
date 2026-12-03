@@ -1,6 +1,6 @@
 const slidesData = [
   {
-    image: "/images/waterheros/h20hfacts.png",
+    image: "/images/waterheros/h20hfacts.webp",
     title: "<h2>H2OH <span>Facts 1</span></h2>",
     content: `<p>Suspendisse lacinia interdum diam, in semper erat egestas nec. Aenean fermentum tellus tortor, non sagittis eros venenatis sit amet.</p>
         <ul>
@@ -14,7 +14,7 @@ const slidesData = [
         `,
   },
   {
-    image: "/images/waterheros/h20hfacts2.png",
+    image: "/images/waterheros/h20hfacts2.webp",
     title: "<h2>H2OH <span>Facts 2</span></h2>",
     content: `<p>Suspendisse lacinia interdum diam, in semper erat egestas nec. Aenean fermentum tellus tortor, non sagittis eros venenatis sit amet.</p>
         <ul>
@@ -28,7 +28,7 @@ const slidesData = [
         `,
   },
   {
-    image: "/images/waterheros/h20hfacts3.png",
+    image: "/images/waterheros/h20hfacts3.webp",
     title: "<h2>H2OH <span>Facts 3</span></h2>",
     content: `<p>Suspendisse lacinia interdum diam, in semper erat egestas nec. Aenean fermentum tellus tortor, non sagittis eros venenatis sit amet.</p>
         <ul>
@@ -42,7 +42,7 @@ const slidesData = [
         `,
   },
   {
-    image: "/images/waterheros/h20hfacts.png",
+    image: "/images/waterheros/h20hfacts.webp",
     title: "<h2>H2OH <span>Facts 4</span></h2>",
     content: `<p>Suspendisse lacinia interdum diam, in semper erat egestas nec. Aenean fermentum tellus tortor, non sagittis eros venenatis sit amet.</p>
         <ul>

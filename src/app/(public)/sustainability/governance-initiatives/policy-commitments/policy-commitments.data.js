@@ -2,7 +2,7 @@ export const policyCommitmentsData = {
   hero: {
     title: "POLICY COMMITMENTS",
     subtitle: "Transparency, Accountability, Sustainability.",
-    banner: "/images/blog/blogBanner.jpg",
+    banner: "/images/blog/blogBanner.webp",
   },
   overview: {
     description: "<p>At Electrosteel Castings Limited, governance is not a compliance checkbox — it is the foundation on which nearly seven decades of trusted manufacturing have been built. Our policy commitments reflect a deliberate, values-driven approach to how we conduct business: with transparency toward stakeholders, responsibility toward communities, and rigour toward the planet.</p><p>ECL's governance structure integrates ethics, sustainability, and accountability at every level of the organisation — from the Board to the plant floor. Our policies are reviewed periodically, audited externally, and aligned with both national regulatory requirements and international best-practice frameworks.</p>"

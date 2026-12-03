@@ -14,7 +14,7 @@ import OurMilesstonesSection from './_components/ourMilesstonesSection'
 const page = () => {
   return (
     <>
-    <HeroSection data={{ title: "Milestones", banner: "/images/board/milestones_large.jpg" }} />
+    <HeroSection data={{ title: "Milestones", banner: "/images/board/milestones_large.webp" }} />
     <OurMilesstonesSection />
     </>
   )

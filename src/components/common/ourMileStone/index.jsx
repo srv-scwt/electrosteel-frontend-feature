@@ -105,7 +105,7 @@ const OurMileStoneSection = ({ isBottomLinkActive = true, data, timelineData = [
         {groupedTimelineData.map((timelineGroup, groupIndex) => (
           <div key={groupIndex} className={`${styles.pipeGifWrapper}`}>
             <Image
-              src={"/images/gif/rp.gif"}
+              src={"/images/gif/rp.webp"}
               fill
               alt="pipe"
               className="absolute object-fill object-center"

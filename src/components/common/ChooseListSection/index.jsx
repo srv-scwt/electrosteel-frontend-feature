@@ -5,7 +5,7 @@ import HTMLRender from "@/components/ui/HTMLRender";
 import { createImageSourceURL } from "@/utils";
 
 const ChooseListSection = ({ data, sectionID }) => {
-  const backgroundImage = createImageSourceURL(data?.image, "/images/product-details/background-img.jpg");
+  const backgroundImage = createImageSourceURL(data?.image, "/images/product-details/background-img.webp");
 
   return (
     <div

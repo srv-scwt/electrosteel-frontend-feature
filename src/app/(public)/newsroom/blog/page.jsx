@@ -34,7 +34,7 @@ const page = async ({ searchParams }) => {
   const heroData = {
     banner:
       createImageSourceURL(homeBanner?.data?.image) ??
-      "/images/blog/blogBanner.jpg",
+      "/images/blog/blogBanner.webp",
     title: homeBanner?.data?.title ?? "Blog",
   };
   return (

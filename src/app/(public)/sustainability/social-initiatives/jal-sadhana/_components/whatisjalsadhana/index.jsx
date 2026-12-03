@@ -50,7 +50,7 @@ export default function WhatisJalSadhana({ label, data = [], rotateImage = null 
       <div className={`${styles.waves} relative z-10`}>
         <div className={styles.wavesImage}>
           <Image
-            src={"/images/dighawaves.gif"}
+            src={"/images/dighawaves.webp"}
             alt="digha waves"
             fill
             className="w-[100%] h-[100%] object-fill object-center"

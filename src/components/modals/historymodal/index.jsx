@@ -17,7 +17,7 @@ const title = historyData?.heading ?? historyData?.title
   //   title: "ELECTROSTEEL CASTINGS LTD. WAS BORN",
   //   description:
   //     "Electrosteel raised USD 40 Million through the issue of Global Depository Receipts (GDRs) in October 2005 and became the first Indian Company to be listed on Professional Securities Market (PSM) of the London Stock Exchange.",
-  //   image: "/images/modal/history.png",
+  //   image: "/images/modal/history.webp",
   // };
 
   return (

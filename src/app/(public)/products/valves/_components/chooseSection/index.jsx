@@ -12,7 +12,7 @@ const lists = [
 
 const ChooseElectrosteel = () => {
   return (
-    <div className={`${styles.backgroundImg} bg-[url('/images/product-details/background-img.jpg')]`}>
+    <div className={`${styles.backgroundImg} bg-[url('/images/product-details/background-img.webp')]`}>
       <div className={styles.container}>
         <div className={`${cstyle.sectionContent} ${styles.title}`}>
           <h2>Why Choose Electrosteel - <span>DI Valves</span> for Water Supply in India?</h2>

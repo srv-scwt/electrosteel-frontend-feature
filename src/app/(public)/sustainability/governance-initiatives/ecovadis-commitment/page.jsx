@@ -12,7 +12,6 @@ export async function generateMetadata() {
   );
 }
 
-export const revalidate = 0;
 
 // ── Shared helper: make the last half of words blue (same pattern as Career page)
 const formatHeading = (text) => {
@@ -97,7 +96,7 @@ export default async function Page() {
         data={{
           title: heroSection.title || "Ecovadis Commitment",
           image: heroSection.image || "",
-          banner: heroSection.image || "/images/blog/blogBanner.jpg",
+          banner: heroSection.image || "/images/blog/blogBanner.webp",
         }}
       />
 

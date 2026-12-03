@@ -18,7 +18,7 @@ export default function ElectrolockJoint() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 md:gap-8 lg:gap-12 items-start">
           <div className="relative w-full h-64 md:h-80 lg:h-[380px]  overflow-hidden shadow-md">
             <Image
-              src="/images/growing_section.png"
+              src="/images/growing_section.webp"
               alt="Factory"
               fill
               className="object-cover"

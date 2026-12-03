@@ -10,7 +10,7 @@ const PoinerInDuctileSection = () => {
           {/* Left Content */}
           <div className="relative w-full h-64 md:h-80 lg:h-[600px]  overflow-hidden shadow-md">
             <Image
-              src="/images/corporateProfileImg.jpg"
+              src="/images/corporateProfileImg.webp"
               alt="Factory"
               fill
               className="object-cover"

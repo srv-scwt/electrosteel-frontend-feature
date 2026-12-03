@@ -14,7 +14,7 @@ export async function generateMetadata() {
 }
 const page = () => {
   const heroData = {
-    banner: "/images/blog/blogBanner.jpg",
+    banner: "/images/blog/blogBanner.webp",
     title: "Sitemap",
   };
 

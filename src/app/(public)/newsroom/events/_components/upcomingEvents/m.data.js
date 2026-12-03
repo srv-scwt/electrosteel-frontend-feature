@@ -5,7 +5,7 @@ export const events = [
     date: "October 30",
     time: "12:00 am",
     location: "Netaji Indoor, Kolkata",
-    image: "/images/events/card/e1.png",
+    image: "/images/events/card/e1.webp",
     link: "/newsroom/events/events1",
   },
   {
@@ -14,7 +14,7 @@ export const events = [
     date: "November 7",
     time: "09:00 am",
     location: "Akhilesh Bhavan, Ranchi",
-    image: "/images/events/card/e2.jpg",
+    image: "/images/events/card/e2.webp",
     link: "/newsroom/events/events1",
   },
   {
@@ -23,7 +23,7 @@ export const events = [
     date: "November 13",
     time: "12:00 am",
     location: "Derbyshire, UK",
-    image: "/images/events/card/e3.jpg",
+    image: "/images/events/card/e3.webp",
     link: "/newsroom/events/events1",
   },
   {
@@ -41,7 +41,7 @@ export const events = [
     date: "December 1",
     time: "12:00 am",
     location: "Delhi, India",
-    image: "/images/events/card/e5.jpg",
+    image: "/images/events/card/e5.webp",
     link: "/newsroom/events/events1",
   },
   {
@@ -50,7 +50,7 @@ export const events = [
     date: "December 15",
     time: "09:00 am",
     location: "New Market, Ranchi",
-    image: "/images/events/card/e6.jpg",
+    image: "/images/events/card/e6.webp",
     link: "/newsroom/events/events1",
   },
   {
@@ -59,7 +59,7 @@ export const events = [
     date: "December 22",
     time: "12:00 am",
     location: "Delhi, India",
-    image: "/images/events/card/e7.jpg",
+    image: "/images/events/card/e7.webp",
     link: "/newsroom/events/events1",
   },
   {

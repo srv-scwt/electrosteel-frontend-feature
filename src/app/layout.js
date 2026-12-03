@@ -18,20 +18,20 @@ const bebasNeue = Bebas_Neue({
 
 // comment
 
+// Montserrat is a variable font: omitting `weight` loads one file that covers
+// 100–900, instead of nine separate files preloaded on every page.
 const montserrat = Montserrat({
   subsets: ["latin"],
-  weight: [
-    "100", "200","300","400","500","600","700","800","900", 
-  ],
   variable: "--font-montserrat",
 });
 
+// Poppins is only used for a few small labels (weights 400/500/600), so it
+// isn't preloaded on every route.
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: [
-    "100", "200", "300", "400", "500", "600", "700", "800", "900",
-  ],
+  weight: ["400", "500", "600"],
   variable: "--font-poppins",
+  preload: false,
 });
 
 export const metadata = {

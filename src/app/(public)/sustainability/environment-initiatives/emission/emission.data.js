@@ -3,7 +3,7 @@ export const emissionData = {
   hero: {
     title: "EMISSION",
     subtitle: "Monitoring, Reducing, Reporting — <span>Responsibly.</span>",
-    banner: "/images/blog/blogBanner.jpg", // Using standard hero banner pattern
+    banner: "/images/blog/blogBanner.webp", // Using standard hero banner pattern
   },
   introduction: {
     title: "<h3 class=\"!text-black [&>span]:!text-black\">Our Commitment to <span>Clean Air</span></h3>",

@@ -232,6 +232,7 @@ export default function OurPeople({ data }) {
           loop
           muted
           playsInline
+          preload="metadata"
           className={styles.videoPlayer}
         >
           <source 

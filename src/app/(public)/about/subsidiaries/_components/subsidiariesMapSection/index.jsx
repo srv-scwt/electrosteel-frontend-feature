@@ -316,7 +316,7 @@ const SubsidiariesMapSection = () => {
                         {/* Background Map */}
                         <div className={styles.mapImage}>
                         <Image
-                            src="/images/maps/map_img2.jpg"
+                            src="/images/maps/map_img2.webp"
                             alt="World map"
                             fill
                             priority

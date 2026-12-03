@@ -20,7 +20,7 @@ import HeroSection from '@/components/common/heroSection'
 const page = () => {
   return (
     <>
-        <HeroSection data={{ title: "COMPANY PROFILE", banner: "/images/hero_banner.png" }}/>
+        <HeroSection data={{ title: "COMPANY PROFILE", banner: "/images/hero_banner.webp" }}/>
         <GrowingFromStrengthSection/>
         <TechnologyInnovation/>
         <ManufacturingFacilities/>

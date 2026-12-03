@@ -8,7 +8,7 @@ import { createImageSourceURL } from "@/utils";
 
 const CurrentManufacture = ({ data, paints = [] }) => {
 
-  const bannerImage = createImageSourceURL(data?.image, "/images/paints/s-b-i-3.png");
+  const bannerImage = createImageSourceURL(data?.image, "/images/paints/s-b-i-3.webp");
 
   return (
     <>

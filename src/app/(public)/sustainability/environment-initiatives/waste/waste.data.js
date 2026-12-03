@@ -2,7 +2,7 @@ export const wasteData = {
   hero: {
     title: "WASTE",
     subtitle: "Reducing, Reusing, and <span>Responsibly Managing Industrial Waste.</span>",
-    banner: "/images/blog/blogBanner.jpg", // Using standard hero banner pattern
+    banner: "/images/blog/blogBanner.webp", // Using standard hero banner pattern
   },
   introduction: {
     title: "<h3 class=\"!text-black [&>span]:!text-black\">Our Approach to <span>Waste Management</span></h3>",

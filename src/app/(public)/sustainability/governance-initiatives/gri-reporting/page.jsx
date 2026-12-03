@@ -12,7 +12,6 @@ export async function generateMetadata() {
   );
 }
 
-export const revalidate = 0;
 
 // ── Same formatHeading helper used on the Career and EPD pages
 const formatHeading = (text) => {
@@ -63,7 +62,7 @@ export default async function Page() {
         data={{
           title: heroSection.title || "GRI Reporting",
           image: heroSection.image || "",
-          banner: heroSection.image || "/images/blog/blogBanner.jpg",
+          banner: heroSection.image || "/images/blog/blogBanner.webp",
         }}
       />
 

@@ -28,7 +28,7 @@ const CsrObjectives = () => {
           {/* Right Image */}
           <div className="relative w-full h-64 md:h-80 lg:h-[416px]  overflow-hidden">
             <Image
-              src="/images/csr/carv_road.png"
+              src="/images/csr/carv_road.webp"
               alt="img"
               fill
               className="object-contain"

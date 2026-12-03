@@ -27,7 +27,7 @@ const page = async ({ params }) => {
   const heroData = {
     banner:
       createImageSourceURL(PageDetails?.data?.bannerImage) ??
-      "/images/events/eventsBanner.jpg",
+      "/images/events/eventsBanner.webp",
     title: PageDetails?.data?.bannerTitle ?? "Events Details",
     imageFit: "object-cover",
     opacity: "opacity-30",

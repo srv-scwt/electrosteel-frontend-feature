@@ -18,7 +18,7 @@ const page = async () => {
   // string), title, and the optional imageFit / opacity class overrides.
   const bannerData = {
     title: "Privacy Statement",
-    image: "/images/menubar/20240207_111708.jpg",
+    image: "/images/menubar/privacy-banner.webp",
     banner: "/images/board/policies_banner_large.jpg",
   };
 

@@ -12,15 +12,15 @@ const MilesStonesRightSlider = () => {
   // Example image data (you can replace or expand)
   const slides = [
     {
-      img: "/images/corporateProfileImg.jpg",
+      img: "/images/corporateProfileImg.webp",
       caption: "View of the Factory in the 60s",
     },
     {
-      img: "/images/corporateProfileImg.jpg",
+      img: "/images/corporateProfileImg.webp",
       caption: "Modern facility upgrade view",
     },
     {
-      img: "/images/corporateProfileImg.jpg",
+      img: "/images/corporateProfileImg.webp",
       caption: "Factory expansion phase",
     },
   ];

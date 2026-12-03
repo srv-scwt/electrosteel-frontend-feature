@@ -3,7 +3,7 @@ const newsData = [
         id: 1,
         date: "SEPTEMBER 30, 2024",
         title: "ELECTROSTEEL PROUDLY PARTNERS WITH DAAMINI",
-        img: "/images/waterheros/image.png",
+        img: "/images/waterheros/image.webp",
     },
     {
         id: 2,
@@ -15,19 +15,19 @@ const newsData = [
         id: 3,
         date: "MAY 1, 2023",
         title: "UBAHRTE SITARE – A CSR INITIATIVE AT SRI PLANT",
-          img: "/images/waterheros/image3.png",
+          img: "/images/waterheros/image3.webp",
     },
     {
         id: 4,
         date: "JULY 10, 2023",
         title: "ANNUAL CULTURAL FEST CELEBRATION",
-          img: "/images/waterheros/image.png",
+          img: "/images/waterheros/image.webp",
     },
     {
         id: 5,
         date: "AUGUST 15, 2023",
         title: "INDEPENDENCE DAY CELEBRATION",
-        img: "/images/waterheros/image3.png",
+        img: "/images/waterheros/image3.webp",
     },
     {
         id: 6,

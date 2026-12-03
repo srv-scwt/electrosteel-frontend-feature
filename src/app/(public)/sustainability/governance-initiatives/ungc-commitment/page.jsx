@@ -11,7 +11,6 @@ export async function generateMetadata() {
   );
 }
 
-export const revalidate = 0;
 
 // ── Same formatHeading helper used on the other Governance Initiatives pages
 const formatHeading = (text) => {
@@ -63,7 +62,7 @@ export default async function Page() {
         data={{
           title: heroTitle || "UNGC Commitment", 
           image: heroImage || "",
-          banner: heroImage || "/images/blog/blogBanner.jpg",
+          banner: heroImage || "/images/blog/blogBanner.webp",
         }}
       />
 

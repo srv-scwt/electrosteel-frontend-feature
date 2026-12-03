@@ -14,7 +14,7 @@ export async function generateMetadata() {
 const page = () => {
   return (
     <>
-    <HeroSection data = {{title: "Facilities" , banner: "/images/hero_banner.png" }} />
+    <HeroSection data = {{title: "Facilities" , banner: "/images/hero_banner.webp" }} />
     <ManufacturingFacilities />
     </>
   )

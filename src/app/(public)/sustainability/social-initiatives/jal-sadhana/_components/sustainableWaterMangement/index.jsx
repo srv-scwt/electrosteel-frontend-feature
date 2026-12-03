@@ -4,6 +4,7 @@ import BottomSection from "./bottomSection";
 import { getJolsadhana } from "@/services/jolsadhana.api";
 import SomethingWentWrong from "@/components/common/SomethingWentWrong";
 import { createVideoSourceURL } from "@/utils";
+import LazyVideo from "@/components/common/LazyVideo";
 
 const SustainableWaterMangement = async () => {
   const jolsadhanaData = await getJolsadhana();
@@ -11,7 +12,7 @@ const SustainableWaterMangement = async () => {
 
   return (
     <section className="relative w-full overflow-hidden">
-      <video
+      <LazyVideo
         className="absolute top-0 left-0 w-full h-full object-cover -z-10"
         src={createVideoSourceURL(jolsadhanaData?.data?.sustainableWaterManagement?.[0]?.video_link)}
         autoPlay

@@ -1,6 +1,6 @@
 export const environmentHeroData = {
   title: "Environment Initiatives",
-  banner: "/images/blog/blogBanner.jpg", // Default hero banner
+  banner: "/images/blog/blogBanner.webp", // Default hero banner
 };
 
 export const overviewIntroData = {

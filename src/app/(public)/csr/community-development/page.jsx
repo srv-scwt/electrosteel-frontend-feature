@@ -15,7 +15,7 @@ import KeysFocusTabArea from './_components/keysFocusTabArea'
 const page = () => {
   return (
     <>
-      <HeroSection data={{title: "Community Development",  banner: "/images/board/csr_banner_big.jpg"}}/>
+      <HeroSection data={{title: "Community Development",  banner: "/images/board/csr_banner_big.webp"}}/>
       <CsrInitiativesSection />
       <KeysFocusTabArea />
     </>

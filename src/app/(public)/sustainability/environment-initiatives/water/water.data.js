@@ -2,7 +2,7 @@ export const waterData = {
   hero: {
     title: "WATER",
     subtitle: "Conserving Every Drop <span>Across Our Operations.</span>",
-    banner: "/images/blog/blogBanner.jpg", // Using standard hero banner pattern
+    banner: "/images/blog/blogBanner.webp", // Using standard hero banner pattern
   },
   introduction: {
     title: "<h3 class=\"!text-black [&>span]:!text-black\">Our Approach to <span>Water Stewardship</span></h3>",

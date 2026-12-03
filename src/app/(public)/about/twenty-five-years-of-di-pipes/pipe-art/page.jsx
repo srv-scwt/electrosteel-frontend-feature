@@ -15,7 +15,7 @@ import PipeArtPostSection from './_components/pipeArtPostSection'
 const page = () => {
   return (
     <>
-    <HeroSection data={{title: "Pipe Art" , banner: "/images/board/pioneering_banner.jpg"}} />
+    <HeroSection data={{title: "Pipe Art" , banner: "/images/board/pioneering_banner.webp"}} />
     <CelebartingSection />
     <PipeArtPostSection />
     </>

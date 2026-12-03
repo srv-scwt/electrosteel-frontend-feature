@@ -4,7 +4,7 @@ export async function getEcovadisData() {
   try {
     const response = await ServerFetch(
       `/frontend/sustainability/ecovedis-data`,
-      { mode: "SSR", revalidate: 0 }
+      { mode: "SSR" }
     );
     console.log(response)
     if (!response) {

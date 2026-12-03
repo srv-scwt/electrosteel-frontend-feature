@@ -28,7 +28,7 @@ export const applicationOfFlange = {
     </li>
   </ul>
 `,
-  image: "/images/product-details/range-img.png",
+  image: "/images/product-details/range-img.webp",
 };
 
 export const advantageOfFlange = {
@@ -82,9 +82,9 @@ export const overviewDuctilePipes = {
       <li>Reliable pre-sales and after-sales support.</li>
     </ul>`,
   image: [
-    { title: "Slide1 ", img: "/images/electrosteel-slider/slider1.png" },
-    { title: "Slide2 ", img: "/images/electrosteel-slider/slider2.jpg" },
-    { title: "Slide3 ", img: "/images/electrosteel-slider/slider3.jpg" },
+    { title: "Slide1 ", img: "/images/electrosteel-slider/slider1.webp" },
+    { title: "Slide2 ", img: "/images/electrosteel-slider/slider2.webp" },
+    { title: "Slide3 ", img: "/images/electrosteel-slider/slider3.webp" },
   ],
 };
 
@@ -137,9 +137,9 @@ export const ductileIronPipeApplication = {
 </ul>
   `,
   image: [
-    { title: "Slide1 ", img: "/images/electrosteel-slider/slider1.png" },
-    { title: "Slide2 ", img: "/images/electrosteel-slider/slider2.jpg" },
-    { title: "Slide3 ", img: "/images/electrosteel-slider/slider3.jpg" },
+    { title: "Slide1 ", img: "/images/electrosteel-slider/slider1.webp" },
+    { title: "Slide2 ", img: "/images/electrosteel-slider/slider2.webp" },
+    { title: "Slide3 ", img: "/images/electrosteel-slider/slider3.webp" },
   ],
 };
 

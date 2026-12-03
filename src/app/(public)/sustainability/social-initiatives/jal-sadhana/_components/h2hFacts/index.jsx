@@ -33,7 +33,7 @@ const H2HFacts = () => {
               <div className={`relative grid grid-cols-1 xl:grid-cols-2 items-start ${styles.slidesWrapper}`}>
                 <div className={`relative ${styles.imageWrapper}`}>
                   <Image
-                    src={slides?.image ?? "/images/waterheros/h20hfacts.png"}
+                    src={slides?.image ?? "/images/waterheros/h20hfacts.webp"}
                     alt="H20H Facts"
                     fill
                     className="absolute w-100 h-100 object-contain object-center"

@@ -4,7 +4,7 @@ export async function getGriReportingData() {
   try {
     const response = await ServerFetch(
       `/frontend/sustainability/gri-reporting-data`,
-      { mode: "SSR", revalidate: 0 }
+      { mode: "SSR" }
     );
 
     if (!response) {

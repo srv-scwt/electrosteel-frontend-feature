@@ -15,7 +15,7 @@ import TestimonialSliderSection from './_components/testimonialSliderSection'
 const page = () => {
   return (
     <>
-    <HeroSection data={{ title: "Corporate PROFILE", banner: "/images/growing_section.png" }} />
+    <HeroSection data={{ title: "Corporate PROFILE", banner: "/images/growing_section.webp" }} />
     <PoinerInDuctileSection />
     <TestimonialSliderSection />
     </>

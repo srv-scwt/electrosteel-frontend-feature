@@ -20,7 +20,7 @@ const socialPosts = [
     date: "21st February, 2025",
     title:
       "#ElectrosteelCastingsLtd is privileged to have partnered the #KeralaWaterAuthority",
-    img: "/images/waterheros/f3.png",
+    img: "/images/waterheros/f3.webp",
   },
   {
     id: 3,

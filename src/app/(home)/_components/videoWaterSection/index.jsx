@@ -1,47 +1,23 @@
 "use client";
 import Image from "next/image";
-import React, { useEffect, useRef, useState } from "react";
+import React from "react";
+import LazyVideo from "@/components/common/LazyVideo";
 import styles from "./style.module.css";
 import { ButtonLink } from "@/components/ui/Button";
 import { createVideoSourceURL } from "@/utils";
 
 export default function VideoWaterSection({ waterSectionData }) {
   const dropWaterSectionData = waterSectionData?.[0];
-  const sectionRef = useRef(null);
-  // This section sits below the fold; attach the video source only once the
-  // section approaches the viewport so the MP4 doesn't compete with the hero.
-  const [isNearViewport, setIsNearViewport] = useState(false);
-
-  useEffect(() => {
-    const node = sectionRef.current;
-    if (!node) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsNearViewport(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin: "300px 0px" }
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
 
   return (
-    <section ref={sectionRef} className="relative w-full overflow-hidden">
+    <section className="relative w-full overflow-hidden">
       {/* Background Video */}
-      <video
-        src={
-          isNearViewport
-            ? createVideoSourceURL(dropWaterSectionData?.video)
-            : undefined
-        }
+      <LazyVideo
+        src={createVideoSourceURL(dropWaterSectionData?.video)}
         autoPlay
         muted
         loop
         playsInline
-        preload="none"
         className="absolute inset-0 w-full h-full object-cover"
       />
       <div className="absolute inset-0 bg-[#004AA175]" />

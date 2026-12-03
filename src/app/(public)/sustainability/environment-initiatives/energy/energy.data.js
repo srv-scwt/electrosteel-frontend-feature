@@ -2,7 +2,7 @@ export const energyData = {
   hero: {
     title: "ENERGY",
     subtitle: "Powering Efficiency. <span>Reducing Intensity.</span>",
-    banner: "/images/blog/blogBanner.jpg", // Using standard hero banner pattern
+    banner: "/images/blog/blogBanner.webp", // Using standard hero banner pattern
   },
   introduction: {
     title: "<h3 class=\"!text-black [&>span]:!text-black\">Our Approach to <span>Energy Management</span></h3>",

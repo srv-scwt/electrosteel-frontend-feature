@@ -4,7 +4,7 @@ export async function getSustainableProcurementData() {
   try {
     const response = await ServerFetch(
       `/frontend/sustainability/sustainable-procurement-data`,
-      { mode: "SSR", revalidate: 0 }
+      { mode: "SSR" }
     );
 
     if (!response) {

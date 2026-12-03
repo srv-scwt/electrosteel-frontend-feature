@@ -9,7 +9,7 @@ const newsData = [
     id: 2,
     date: "JANUARY 26, 2024",
     title: "REPUBLIC DAY CELEBRATION 2024",
-    img: "/images/jalsadhanablog/image2.jpg",
+    img: "/images/jalsadhanablog/image2.webp",
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const newsData = [
     id: 5,
     date: "AUGUST 15, 2023",
     title: "INDEPENDENCE DAY CELEBRATION",
-    img: "/images/jalsadhanablog/image2.jpg",
+    img: "/images/jalsadhanablog/image2.webp",
   },
   {
     id: 6,

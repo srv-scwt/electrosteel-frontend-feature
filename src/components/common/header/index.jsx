@@ -379,7 +379,7 @@ export default function Navbar() {
                     >
                       {link.name}
                     </button>
-                    {link.href === "/sustainability" && <Image className="absolute bottom-0 right-0" width={30} height={60} alt="plant" src="/images/plantgrow.gif" />}
+                    {link.href === "/sustainability" && <Image className="absolute bottom-0 right-0" width={30} height={60} alt="plant" src="/images/plantgrow.webp" />}
                   </li>
                 ),
               )}

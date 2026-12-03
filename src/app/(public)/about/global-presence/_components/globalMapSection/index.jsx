@@ -8,7 +8,7 @@ const GlobalMapSection = () => {
         <section className="">
             <div className={`${styles.containerLg} !py-0`}>
                     <Image
-                        src="/images/maps/map_img1.jpg"
+                        src="/images/maps/map_img1.webp"
                         alt="img"
                         fill
                         className="!relative"
