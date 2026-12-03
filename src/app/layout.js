@@ -34,6 +34,41 @@ const poppins = Poppins({
   preload: false,
 });
 
+// Safety net for pages that render without CSS. The CDN in front of the site
+// does not cache /_next/static, so every first-time visitor fetches CSS from
+// the Node server; if that request fails (server restarting, a deploy in
+// progress, a dropped connection) the page shows unstyled HTML. Browsers then
+// cache CSS for a year, which is why it only ever hits first-time visits.
+// This detects a failed Next.js stylesheet and reloads once. The
+// sessionStorage guard allows at most one automatic reload per 30 seconds,
+// so it can never loop.
+const cssRecoveryScript = `
+(function () {
+  var KEY = "css-recovery-at";
+  function isNextCss(el) {
+    return el && el.tagName === "LINK" && /stylesheet/i.test(el.rel) &&
+      (el.getAttribute("href") || "").indexOf("/_next/static/") !== -1;
+  }
+  function recover() {
+    try {
+      var last = Number(sessionStorage.getItem(KEY) || 0);
+      if (Date.now() - last < 30000) return;
+      sessionStorage.setItem(KEY, String(Date.now()));
+    } catch (e) { return; }
+    setTimeout(function () { location.reload(); }, 1000);
+  }
+  document.addEventListener("error", function (e) {
+    if (isNextCss(e.target)) recover();
+  }, true);
+  window.addEventListener("load", function () {
+    var links = document.querySelectorAll('link[rel="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      if (isNextCss(links[i]) && !links[i].sheet) { recover(); return; }
+    }
+  });
+})();
+`;
+
 export const metadata = {
   ...buildMetadata({ currentURL: SITE_URL }),
   // Renders <meta name="google-site-verification" content="..." /> for Search Console.
@@ -45,6 +80,12 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <script
+          id="css-recovery"
+          dangerouslySetInnerHTML={{ __html: cssRecoveryScript }}
+        />
+      </head>
       <body className={`${bebasNeue.variable} ${montserrat.variable} ${poppins.variable} antialiased`}>
         {/* Google Analytics (gtag.js). afterInteractive keeps it out of the
             critical path while still loading on every route. */}
