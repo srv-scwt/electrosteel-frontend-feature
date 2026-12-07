@@ -98,35 +98,73 @@ export default async function Page() {
       {tab2 && (
         <section id="sustainability-focus" className="scroll-mt-24 bg-[#f5f5f5]">
           <div className={cstyles.containerLg}>
-            <div className={`${cstyles.sectionContent} mb-6`}>
-              {tab2.title && (
-                <div
-                  dangerouslySetInnerHTML={{
-                    __html: `<h2>${formatHeading(tab2.title)}</h2>`,
-                  }}
-                />
-              )}
-              {tab2.description && (
-                <div
-                  className="mb-6"
-                  dangerouslySetInnerHTML={{
-                    __html: tab2.description.trim().startsWith("<p")
-                      ? tab2.description
-                      : `<p>${tab2.description}</p>`,
-                  }}
-                />
+            <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
+              <div className={tab4?.image ? "lg:col-span-7" : "lg:col-span-12"}>
+                <div className={`${cstyles.sectionContent} mb-6`}>
+                  {tab2.title && (
+                    <div
+                      dangerouslySetInnerHTML={{
+                        __html: `<h2>${formatHeading(tab2.title)}</h2>`,
+                      }}
+                    />
+                  )}
+
+                  {/* Standfirst under the heading. Falls back to the UNGC
+                      commitment line (tab 4) while this tab has no copy of its
+                      own, so editing it in the CMS updates both places. The
+                      !important sizing is needed because globals.css forces
+                      `p { font-size: 18px !important }` above 769px. */}
+                  {(tab2.description || tab4?.description) && (
+                    <div
+                      className="mb-6 max-w-[62ch] [&_p]:!text-[18px] [&_p]:!leading-[1.6] [&_p]:!text-[#1a1a1a] md:[&_p]:!text-[22px]"
+                      dangerouslySetInnerHTML={{
+                        __html: (() => {
+                          const copy = tab2.description || tab4.description;
+                          return copy.trim().startsWith("<p") ? copy : `<p>${copy}</p>`;
+                        })(),
+                      }}
+                    />
+                  )}
+                </div>
+
+                {tab2.table_data2 && Array.isArray(tab2.table_data2) && tab2.table_data2.length > 0 && (
+                  <ul className="space-y-4 pb-2">
+                    {tab2.table_data2.map((bullet, idx) => (
+                      <ChecklistItem key={idx}>
+                        <span dangerouslySetInnerHTML={{ __html: bullet }} />
+                      </ChecklistItem>
+                    ))}
+                  </ul>
+                )}
+              </div>
+
+              {/* The UN Global Compact mark, reused from the band above the
+                  footer. It is a white logo on transparency, so it sits on a
+                  blue panel here — on this section's light grey it would be
+                  invisible. */}
+              {tab4?.image && (
+                <div className="lg:col-span-5">
+                  <div className="flex flex-col items-center justify-center rounded-2xl bg-[#004aa1] px-6 py-8 sm:px-8 sm:py-10 lg:sticky lg:top-28">
+                    <img
+                      src={tab4.image}
+                      alt="UN Global Compact"
+                      loading="lazy"
+                      decoding="async"
+                      className="h-auto w-full max-w-[260px] object-contain sm:max-w-[320px]"
+                    />
+                    {/* A <span>, not a <p>: globals.css forces
+                        `p, li { font-size: 18px !important }` above 769px,
+                        which would otherwise shrink this on desktop. */}
+                    <span
+                      className="mt-7 block text-center text-[32px] uppercase leading-none tracking-[0.08em] text-white sm:text-[40px]"
+                      style={{ fontFamily: "var(--font-bebas-neue)" }}
+                    >
+                      2026 Participant
+                    </span>
+                  </div>
+                </div>
               )}
             </div>
-
-            {tab2.table_data2 && Array.isArray(tab2.table_data2) && tab2.table_data2.length > 0 && (
-              <ul className="space-y-4 pb-2">
-                {tab2.table_data2.map((bullet, idx) => (
-                  <ChecklistItem key={idx}>
-                    <span dangerouslySetInnerHTML={{ __html: bullet }} />
-                  </ChecklistItem>
-                ))}
-              </ul>
-            )}
           </div>
         </section>
       )}
@@ -174,59 +212,9 @@ export default async function Page() {
         </section>
       )}
 
-      {/* ── Section 4: UNGC Callout / Communication on Progress ──────── */}
-      {tab4 && (
-        <section id="ungc-callout" className="scroll-mt-24 relative w-full overflow-hidden py-6 lg:py-8">
-          {/* Background Image */}
-          <div className="absolute inset-0 -z-20">
-            <Image
-              src="/images/sustainability/environment_initiatives/sustainability-emission.webp"
-              alt="UNGC Callout Background"
-              fill
-              className="object-cover"
-            />
-          </div>
-
-          {/* Overlay */}
-          <div className="absolute inset-0 bg-[#004aa1] opacity-80 -z-10" />
-
-          <div className={cstyles.containerLg}>
-            <div className="flex flex-col md:flex-row items-center gap-8 lg:gap-16 relative z-10">
-              {tab4.image && (
-                <div className="w-full md:w-1/2 flex justify-center items-center">
-                  <img
-                    src={tab4.image}
-                    alt="UN Global Compact"
-                    className="w-full max-w-[280px] sm:max-w-[350px] lg:max-w-[450px] h-auto object-contain"
-                  />
-                </div>
-              )}
-              
-              <div className="w-full md:w-1/2 flex flex-col justify-center">
-                {tab4.title && (
-                  <div className={`${cstyles.sectionContent} mb-4 [&_h2]:!text-white [&_span]:!text-white`}>
-                    <div
-                      dangerouslySetInnerHTML={{
-                        __html: `<h2>${formatHeading(tab4.title)}</h2>`,
-                      }}
-                    />
-                  </div>
-                )}
-                {tab4.description && (
-                  <div
-                    className={`${cstyles.sectionParaH2Type} text-white opacity-95 [&_p]:!text-[18px] md:[&_p]:!text-[22px] lg:[&_p]:!text-[26px] xl:[&_p]:!text-[30px] [&_p]:!leading-[1.6]`}
-                    dangerouslySetInnerHTML={{
-                      __html: tab4.description.trim().startsWith("<p")
-                        ? tab4.description
-                        : `<p>${tab4.description}</p>`,
-                    }}
-                  />
-                )}
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
+      {/* The UNGC callout band that used to sit here has been removed.
+          Its logo and commitment line now appear in the Our Sustainability
+          Focus section above, which still reads them from tab 4. */}
     </>
   );
 }
